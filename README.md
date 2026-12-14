@@ -18,6 +18,26 @@ HeadDeck provides a clean, responsive interface for managing your self-hosted [H
 - **Policy editor** — Edit JSON/HuJSON access control policies with syntax highlighting, line numbers, undo/redo and manual formatting.
 - **Settings** — Light, dark and system themes, optional device authentication and server connection information.
 
+## Screenshots
+
+### Dashboard
+
+![HeadDeck dashboard in dark mode](docs/screenshots/dashboard-dark.png)
+
+### Network management
+
+| Users | Nodes |
+| --- | --- |
+| ![User management](docs/screenshots/users-dark.png) | ![Node management](docs/screenshots/nodes-dark.png) |
+| **Routes** | **Pre-authentication keys** |
+| ![Route management](docs/screenshots/routes-dark.png) | ![Pre-authentication key management](docs/screenshots/pre-auth-keys-dark.png) |
+| **API keys** | **Policy editor** |
+| ![API key management](docs/screenshots/api-keys-dark.png) | ![Policy editor](docs/screenshots/policy-dark.png) |
+
+### Settings
+
+![HeadDeck settings](docs/screenshots/settings-dark.png)
+
 ## Platforms
 
 HeadDeck is built with Flutter for mobile and desktop, with responsive layouts for different screen sizes.

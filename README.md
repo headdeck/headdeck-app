@@ -129,3 +129,11 @@ Before submitting a pull request, format your changes and run `flutter analyze`.
 HeadDeck is an independent, unofficial project and is not affiliated with, endorsed by or sponsored by Headscale or Tailscale. Headscale, Tailscale and related names and marks belong to their respective owners.
 
 HeadDeck is intended for administrators managing networks they are authorized to access.
+
+## License
+
+HeadDeck App is licensed under the [Apache License 2.0](LICENSE).
+
+## Vulnerability reporting
+
+Please report security vulnerabilities privately as described in [SECURITY.md](SECURITY.md).

@@ -1,12 +1,12 @@
 # Security Policy
 
-Security is an important part of HeadDeck. As a web interface for Headscale management, HeadDeck may handle sensitive API credentials, network configuration, and administrative operations.
+Security is an important part of HeadDeck. As a cross-platform administration application for Headscale, HeadDeck may handle sensitive API credentials, network configuration, and administrative operations.
 
 We appreciate responsible security research and coordinated vulnerability disclosure.
 
 ## Supported Versions
 
-HeadDeck is currently under active development and has not reached its first stable release.
+HeadDeck App is currently under active development and has not reached its first stable release.
 
 | Version | Security Support |
 |---|---|
@@ -22,7 +22,7 @@ Once stable releases are available, this section will be updated to document whi
 
 If you discover a potential security vulnerability, report it privately through one of the following channels:
 
-**Preferred:** [GitHub Private Vulnerability Reporting](https://github.com/headdeck/headdeck/security/advisories/new), if enabled for this repository.
+**Preferred:** [GitHub Private Vulnerability Reporting](https://github.com/headdeck/headdeck-app/security/advisories/new), if enabled for this repository.
 
 **Email:** [contact@headdeck.org](mailto:contact@headdeck.org)
 
@@ -56,9 +56,10 @@ Security issues may include, but are not limited to:
 - Authentication and authorization bypasses.
 - Headscale API key exposure or improper handling.
 - Session management vulnerabilities.
-- Cross-site scripting (XSS).
-- Cross-site request forgery (CSRF).
-- Server-side request forgery (SSRF).
+- Insecure local credential storage or unintended credential disclosure.
+- Device authentication bypasses.
+- Improper TLS certificate validation or insecure transport.
+- Platform-specific vulnerabilities, including web security issues where applicable.
 - Unauthorized network or node management operations.
 - Sensitive information disclosure.
 - Dependency vulnerabilities with a demonstrable impact on HeadDeck.
@@ -74,26 +75,25 @@ When investigating potential vulnerabilities:
 - Do not attempt social engineering against maintainers or contributors.
 - Use test credentials and isolated environments whenever possible.
 
-## Deployment Security
+## Application and Connection Security
 
-HeadDeck is intended to be deployed by administrators who control their own Headscale infrastructure.
+HeadDeck App is intended for administrators who are authorized to manage their Headscale infrastructure.
 
-Once authentication integration is implemented, deployments should follow these security practices:
-
-- Use HTTPS for public-facing HeadDeck deployments.
-- Protect Headscale API keys and authentication secrets.
-- Configure the Headscale endpoint through server-side environment variables.
+- Use HTTPS when connecting to Headscale. HTTP connections are unencrypted and require explicit confirmation.
+- Protect Headscale API keys and revoke compromised credentials promptly.
+- Saved session credentials use Flutter Secure Storage; protection depends on the platform and its configuration.
+- Enable device authentication on supported devices when appropriate. Local authentication does not replace Headscale server-side authorization.
 - Restrict direct access to the Headscale management API where practical.
-- Keep HeadDeck, Headscale, and dependencies updated.
-- Avoid exposing development builds to untrusted networks.
-- Use appropriate network access controls and monitoring.
+- Keep HeadDeck App, Headscale, the operating system, and dependencies updated.
+- Use trusted application builds and appropriate network access controls.
+- Avoid exposing development web builds to untrusted networks.
 
-HeadDeck's authentication and Headscale API integration are still under development. **The current development version must not be considered production-ready.**
+HeadDeck App has not yet reached its first stable release. Evaluate development and pre-release builds before using them in production environments.
 
 ## Security Updates
 
 Security fixes and advisories will be communicated through the project's GitHub repository when applicable.
 
-Repository: https://github.com/headdeck/headdeck
+Repository: https://github.com/headdeck/headdeck-app
 
 Thank you for helping keep HeadDeck and its community secure.
